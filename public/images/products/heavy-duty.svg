@@ -1,0 +1,79 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#374151;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1f2937;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="spongeGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#b91c1c;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#991b1b;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="30" flood-color="#00000050"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#4b5563" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+  </defs>
+  
+  <rect width="800" height="600" fill="url(#bgGrad3)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  
+  <!-- Industrial elements -->
+  <rect x="50" y="500" width="700" height="50" fill="#111827"/>
+  <rect x="50" y="500" width="700" height="5" fill="#fbbf24"/>
+  
+  <!-- Industrial Sponge -->
+  <g filter="url(#shadow3)">
+    <!-- Main block -->
+    <rect x="150" y="150" width="500" height="300" rx="15" fill="url(#spongeGrad3)"/>
+    
+    <!-- 3D effect sides -->
+    <path d="M650 150 L700 170 L700 430 L650 450 Z" fill="#7f1d1d"/>
+    <path d="M150 450 L650 450 L700 430 L200 430 Z" fill="#7f1d1d"/>
+    
+    <!-- Industrial rivets/strength indicators -->
+    <g fill="#fbbf24">
+      <circle cx="200" cy="200" r="8"/>
+      <circle cx="600" cy="200" r="8"/>
+      <circle cx="200" cy="400" r="8"/>
+      <circle cx="600" cy="400" r="8"/>
+      <circle cx="400" cy="200" r="8"/>
+      <circle cx="400" cy="400" r="8"/>
+    </g>
+    
+    <!-- Reinforcement lines -->
+    <g stroke="#fbbf24" stroke-width="3" opacity="0.6">
+      <line x1="180" y1="250" x2="620" y2="250"/>
+      <line x1="180" y1="300" x2="620" y2="300"/>
+      <line x1="180" y1="350" x2="620" y2="350"/>
+    </g>
+    
+    <!-- Dense texture pattern -->
+    <g fill="#000" opacity="0.15">
+      <circle cx="250" cy="225" r="12"/>
+      <circle cx="350" cy="275" r="15"/>
+      <circle cx="450" cy="225" r="12"/>
+      <circle cx="550" cy="275" r="14"/>
+      <circle cx="300" cy="325" r="13"/>
+      <circle cx="500" cy="325" r="11"/>
+      <circle cx="400" cy="375" r="14"/>
+    </g>
+  </g>
+  
+  <!-- Industrial badges -->
+  <rect x="580" y="80" width="160" height="70" rx="8" fill="#dc2626"/>
+  <text x="660" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#fff">HEAVY DUTY</text>
+  <text x="660" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#fef3c7">INDUSTRIAL GRADE</text>
+  
+  <rect x="60" y="80" width="140" height="60" rx="8" fill="#fbbf24"/>
+  <text x="130" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1f2937">MAX DURABILITY</text>
+  
+  <!-- Stats at bottom -->
+  <g fill="#9ca3af" font-family="Arial, sans-serif" font-size="14">
+    <text x="200" y="530" text-anchor="middle">45 kg/m³ Density</text>
+    <text x="400" y="530" text-anchor="middle">Chemical Resistant</text>
+    <text x="600" y="530" text-anchor="middle">90°C Temp Range</text>
+  </g>
+</svg>
